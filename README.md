@@ -12,12 +12,12 @@ Calculated GC content and translated DNA into protein sequence.
 ### 2. Cancer Gene Expression Analysis
 Analysed cancer gene expression data using Pandas.
 Created a volcano plot to identify important upregulated and downregulated genes.
-![Volcano Plot](Volcano%20plot.png)
+![Volcano Plot](volcano_plot.png)
 
 ### 3. Machine Learning Classification
 Built a machine learning model using Scikit-learn.
 Checked model performance using a confusion matrix.
-![Diagnostic Matrix](diagnostic%matrix.png)
+![Diagnostic Matrix](diagnostic_matrix.png)
 
 ### 4. MRSA Analysis
 Analysed MRSA related biological data using Python.
