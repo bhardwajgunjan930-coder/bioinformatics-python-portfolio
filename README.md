@@ -24,6 +24,12 @@ Analysed MRSA related biological data using Python.
 Cleaned data and created visualisations to understand patterns.
 ![Graph](graph.png)
 
+### 5. Sickle Cell Mutation Analysis
+Analysed the HBB gene sequence from NCBI using Biopython.
+Introduced the sickle cell mutation (GAG -> GTG) and compared normal and mutant protein.
+Created a hydrophobicity plot to show how one amino acid change (E -> V) makes the protein stick together.
+![Hydrophobicity Plot](hydrophobicity_graph.png)
+
 ## Skills
 Python, Pandas, NumPy, Matplotlib, Scikit-learn, Biopython
 
